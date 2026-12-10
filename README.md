@@ -63,7 +63,7 @@ ViceM is an independent multiplayer framework for GTA VI, in the spirit of FiveM
   server relays player state (the SA-MP approach), because there is no shared simulation to reuse.
 - **A launcher** — install, local server list and public server list in one desktop app.
 
-**No game files, keys or assets — ever.** ViceM requires your own legitimate copy of the game; it ships
+**No game files, keys or assets — ever.** ViceM requires your own """"""""legitimate"""""""" copy of the game; it ships
 plugins, never content.
 
 ## Where it stands
