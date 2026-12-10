@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="#the-short-version">Short version</a> ·
   <a href="#where-it-stands">Status</a> ·
   <a href="#recent-progress">Progress</a> ·
   <a href="#roadmap">Roadmap</a> ·
@@ -27,6 +28,27 @@
 > **This repository is a public status page, not the source code.** The code lives in a private repository, so
 > nothing here is buildable — this page exists so people can follow what the project is and how far it has got.
 > Use **Watch** to get notified when the status changes, or open an issue to say hello or share ideas.
+
+## The short version
+
+In plain words, what we already have:
+
+- ✅ **You can play with friends.** Two people join the same world, see each other walking around, chat
+  and drive. It works today, in a rough pre-alpha way.
+- ✅ **You run your own server.** One small program, on your PC or on a rented server. No company, no
+  accounts, no permission from anyone.
+- ✅ **You change how it plays by editing simple scripts.** Gameplay is written in Lua files: commands,
+  events, logic. Edit a file, restart, done.
+- ✅ **Other players show up as characters with name tags.** You see them move, talk and get in cars.
+- ✅ **Chat, spawn, teleport, cars.** Press T to talk; commands like `/car` and `/tp` work.
+- ✅ **Scripts can control the game itself.** Spawn peds and cars, teleport, fill or empty the streets —
+  scripts call the game's own functions through a bridge.
+- ✅ **A launcher app** installs everything and lets you create or join servers with a button.
+- ✅ **Your game stays yours.** ViceM includes zero game files. You need your own copy of GTA VI.
+- ✅ **Free to follow, no strings.** This status page is public; the source code is private for now.
+
+Still being built (not there yet): smooth movement at long distance, vehicle sync between players, a fully
+empty freeroam world with no story mode, and safe internet play for strangers.
 
 ## What is ViceM?
 
